@@ -1,0 +1,11 @@
+# Python
+backend/venv/
+
+# Node
+frontend/node_modules/
+
+# OS
+.DS_Store
+
+# Env
+.env
